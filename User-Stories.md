@@ -1,21 +1,19 @@
 # Signing up
-
- - As a non authorized user I should be able to create an account.
-    - I want to have my own personalized account with events that I want to join.
-
- - As a non authorized user who doesn't have an account I should have a link to the sign up form.
-    - I want to have easy access to the page that allows me to signup for the website.
-       - When signing up I should be prompted to enter a username, email address, password, confirm password and a button to submit and redirect to a home page. 
-       - If I unsuccessfully try to sign up, the page should refresh with the info I have already input filled in.
-
-    - I want to feel like my account is safe. My account should not be able to be logged into with false information.
+## Create User
+* As a non authorized user I should be able to create an account so that I can have create my own posts, and engage with other posts.
+### Acceptance Criteria
+* When I navigate to the site, I am directed to a login page with a clear sign up button.
+* When I click the sign up button, I am directed to a sign up form to create an account.
+* When signing up I should be prompted to enter a username, email address, password, confirm password and a button to submit and redirect to a home page. 
+* If I unsuccessfully try to sign up, the page should refresh with the info I have already input filled in.
+* I want to feel like my account is safe. My account should not be able to be logged into with false information.
 
 # Images
 ## Create Post
-* As a registered gamer, I want to be able to create my own blog on the website, so I can spread my knowledge on games.
+* As a registered user, I want to be able to create my own post on the website, so I can share my interests with others.
 ### Acceptance Criteria 
-* When I'm logged in there will be a "Create Blog" button.
-* When I click the button I am directed to a blog form with title field, body field, and a submit button.
+* When I'm logged in there will be a "Create Post" button.
+* When I click the button I am directed to a post form with title field, body field, and a submit button.
 * Once I click the submit button I will be directed to my profile page with all my posts.
 
 ## Read Post
