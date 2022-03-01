@@ -10,7 +10,38 @@
 
     - I want to feel like my account is safe. My account should not be able to be logged into with false information.
 
+# Images
+## Create Post
+* As a registered gamer, I want to be able to create my own blog on the website, so I can spread my knowledge on games.
+### Acceptance Criteria 
+* When I'm logged in there will be a "Create Blog" button.
+* When I click the button I am directed to a blog form with title field, body field, and a submit button.
+* Once I click the submit button I will be directed to my profile page with all my posts.
 
+## Read Post
+* As a registered gamer, I want to be able to click on a post, so I can read the selected post.
+### Acceptance Criteria 
+* When clicking on the title of the post I will get directed to the specific post page.
+* The page will show the title and body of the posts.
+* The post page will have a like and comment button.
+
+## Update Post
+* As a registered gamer, I want to be able to click the edit button, so I can change my selected post.
+### Acceptance Criteria 
+* In the post page there will be an edit button.
+* Once I click the edit button I will be directed to the post form with the post already filled .
+* I will be able to change the fields in the form.
+* Once the changes are made there will be an update button.
+* When clicking the update button the changes will be saved and I'll be directed to my profile page with all my posts.
+
+## Delete Post
+* As a registered gamer, I want to be able to click the delete button, so I can delete any of my posts.
+### Acceptance Criteria 
+* In the post page there will be a delete button.
+* Once I click the delete button I will be directed to a confirmation page.
+* In the confirmation page there will be a delete and cancel button.
+* If I click the delete button the post will be deleted and I will be directed to my profile page with all my posts.
+* If I click the cancel button I will be directed to the original page I was on.
 # Comments
 ## Read Comments
 * As a registered gamer, I want to be able to read comments on gamer-logs, so I can see the opinions of other gamers.
