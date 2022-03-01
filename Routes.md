@@ -20,7 +20,7 @@ GET /new_post_form
 
 GET /posts/post_id
 
-* Make a new post
+* Make a new post *
 
 POST /new_post
 
