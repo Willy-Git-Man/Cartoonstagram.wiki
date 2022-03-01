@@ -10,6 +10,7 @@ List of features needed for the Minimum Viable Product (MVP)
 
 List of user stories for each feature
 
+## [Routes](https://github.com/Willy-Git-Man/Instagram/wiki/Routes)
 
 ## Database Schema
 
