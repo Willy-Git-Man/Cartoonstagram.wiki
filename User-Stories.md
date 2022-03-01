@@ -8,6 +8,21 @@
 * If I unsuccessfully try to sign up, the page should refresh with the info I have already input filled in.
 * I want to feel like my account is safe. My account should not be able to be logged into with false information.
 
+## Log in
+* As a registered and authorized user, I want to be able to log into Cartoonstagram website, so I can post, like, and comment. 
+### Acceptance Criteria
+* When I'm on the log in page
+    * I would like to be able to log in with an email and password.
+    * I would like to be logged in once I submit the log in form.
+* If email or password are invalid I will receive an invalid message and prompt with the login form again.
+
+## Log out
+* As a registered and authorized user, I want to be able to log out from the Cartoonstagram website, so I can insure my accounts safety.
+### Acceptance Criteria
+* When I'm logged in a log out button will appear in the navigation.
+* If I click the log out button I will be redirected to the home page and my session will end.
+
+
 # Images
 ## Create Post
 * As a registered user, I want to be able to create my own post on the website, so I can share my interests with others.
