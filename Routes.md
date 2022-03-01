@@ -8,23 +8,36 @@ Visit the home feed
 
 ## Users
 
+Visit sign up form
+
 * GET /sign_up
+
+Create new user
+
+* POST /new_user
+
+Visit log in form
 
 * GET /log_in
 
-* POST /new_user
+Visit user profile page
 
 * GET /users/user_id
 
 ## Posts
 
-* GET /new_post_form
+Visit new post form
 
-* GET /posts/post_id
+* GET /new_post_form
 
 Make a new post
 
 * POST /new_post
+
+Visit a post detail page
+
+* GET /posts/post_id
+
 
 ## Comments
 
