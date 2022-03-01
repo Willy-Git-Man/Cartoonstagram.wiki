@@ -30,7 +30,7 @@ GET new post form
 
 * GET /new_post_form
 
-Make a new post
+CREATE a post
 
 * POST /new_post
 
@@ -38,11 +38,11 @@ DELETE a post
 
 * DELETE /posts/<int:post_id>
 
-Visit a post detail page
+GET a post detail page
 
 * GET /posts/post_id
 
-Update a post
+UPDATE a post
 
 * PUT /posts/post_id
 
