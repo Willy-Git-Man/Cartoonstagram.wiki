@@ -6,7 +6,7 @@ This project is based off of [Instagram](https://www.instagram.com/)
 
 List of features needed for the Minimum Viable Product (MVP)
 
-## [User Stories]
+## [User Stories](https://github.com/Willy-Git-Man/Instagram/wiki/User-Stories)
 
 List of user stories for each feature
 
