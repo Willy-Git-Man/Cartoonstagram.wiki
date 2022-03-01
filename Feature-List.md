@@ -9,4 +9,4 @@ Logged in users are directed to their profile page which displays their events, 
 ## 3: Users can Create/Read/Update/Delete 'Images'
 ## 4: Users can Create/Read/Delete/Update 'Comments'
 ## 5: Users can Create/Read/Update 'Likes'
-## 6: User Create/Delete Follows
+## 6: User can Create/Delete Follows
