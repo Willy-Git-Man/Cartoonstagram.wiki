@@ -11,6 +11,6 @@ List of features needed for the Minimum Viable Product (MVP)
 List of user stories for each feature
 
 
-## [Database Schema]
+## ![CartoonstaGram](https://user-images.githubusercontent.com/52753308/156080444-47b3b064-4fdb-47f4-aecf-9cebcb6bcc29.png)
 
 Schema of the PostgresQL database
