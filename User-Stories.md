@@ -9,3 +9,61 @@
        - If I unsuccessfully try to sign up, the page should refresh with the info I have already input filled in.
 
     - I want to feel like my account is safe. My account should not be able to be logged into with false information.
+
+
+# Comments
+## Read Comments
+* As a registered gamer, I want to be able to read comments on gamer-logs, so I can see the opinions of other gamers.
+### Acceptance Criteria
+* When I'm on a post page, I will see an icon for comments.
+* When I click on the icon, a comments sidebar will appear on the right side of the page.
+* The sidebar will contain all of the previous comments on the post.
+* The comments will be ordered from most recent to least recent.
+
+## Create Comment
+* As a registered gamer, I want to be able to comment on gamer-logs, so I can share my opinions.
+### Acceptance Criteria
+* There will be a text input box at the top of the comments sidebar.
+* I can write my own comment in the text box and hit submit to submit my comment.
+* My new comment will appear at the top of the comments sidebar.
+
+## Update Comment
+* As a registered gamer, I want to be able to edit my comments, so that I can fix mistakes and rephrase if necessary
+### Acceptance Criteria
+* When I'm logged in, I will see a button for editing on comments that I wrote.
+* When I click the edit button, a new form will appear, prepopulated with the text from my comment.
+* I can make changes, and click a submit button on the form to update my comment.
+
+## Delete Comment
+* As a registered gamer, I want to be able to delete my comments, so that I can remove the comment from the post.
+### Acceptance Criteria
+* When I'm logged in, I will see a button for editing on comments that I wrote.
+* When I click the delete button, my comment will be removed from the comments section.
+
+# Likes
+## Create Likes
+* As a registered and authorized user, I want to be able to like posts and comments that are on my feed, so I can show my enjoyment from reading the post.
+### Acceptance Criteria
+* When seeing a post or comment there will be a like button.
+* When I click the like button the color will change and the total number of likes will increase by one.
+
+## Delete Likes
+* As a registered and authorized user, I want to be able to remove my likes from any posts and comments that I've liked in the past, so I can remove the like if I realize I do not like the post.
+### Acceptance Criteria 
+* When seeing a post or comment there will be a like button that indicates I have already liked it.
+* When I click the button, it will revert to its original color and the total number of likes will decrease by one.
+
+# Follows
+## Create Follow
+* As a registered and authorized gamer, I want to be able follow other users, so I can read their posts in my feed.
+### Acceptance Criteria
+* When I'm reading a post, there will be a "follow" button next to the author's name.
+* When I click the button, the "follow" button will change to "following".
+* The author's stories will then appear on my feed.
+
+## Delete Follow
+* As a registered and authorized gamer, I want to be able to unfollow anyone I have followed, so I can no longer see their posts on my feed.
+### Acceptance Criteria
+* When I'm reading a post, there will be a "following" button next to the author's name.
+* When I click the button, the "following" button will change to "follow".
+* The author's stories will then no longer appear on my feed.
