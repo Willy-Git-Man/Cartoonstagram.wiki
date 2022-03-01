@@ -14,59 +14,59 @@
 ### Acceptance Criteria 
 * When I'm logged in there will be a "Create Post" button.
 * When I click the button I am directed to a post form with title field, body field, and a submit button.
-* Once I click the submit button I will be directed to my profile page with all my posts.
+* Once I click the submit button I will be directed to my home page.
 
 ## Read Post
-* As a registered gamer, I want to be able to click on a post, so I can read the selected post.
+* As a registered user, I want to be able to click on a post, so I can view the selected post.
 ### Acceptance Criteria 
-* When clicking on the title of the post I will get directed to the specific post page.
+* When clicking on the image or text of the post I will get directed to the specific post page.
 * The page will show the title and body of the posts.
 * The post page will have a like and comment button.
 
 ## Update Post
-* As a registered gamer, I want to be able to click the edit button, so I can change my selected post.
+* As a registered user, I want to be able to click the edit button, so I can change my selected post.
 ### Acceptance Criteria 
 * In the post page there will be an edit button.
-* Once I click the edit button I will be directed to the post form with the post already filled .
-* I will be able to change the fields in the form.
-* Once the changes are made there will be an update button.
+* Once I click the edit button I will be directed to the post form with the post already filled.
+* I will be able to edit the input in the form.
+* Once the changes are made there will be a confirm update button.
 * When clicking the update button the changes will be saved and I'll be directed to my profile page with all my posts.
 
 ## Delete Post
-* As a registered gamer, I want to be able to click the delete button, so I can delete any of my posts.
-### Acceptance Criteria 
-* In the post page there will be a delete button.
-* Once I click the delete button I will be directed to a confirmation page.
+* As a registered user, I want to be able to click a delete button, so I can delete any of my posts.
+### Acceptance Criteria
+* On the post page there will be a delete button.
+* When I click the delete button I will be directed to a confirmation page.
 * In the confirmation page there will be a delete and cancel button.
 * If I click the delete button the post will be deleted and I will be directed to my profile page with all my posts.
 * If I click the cancel button I will be directed to the original page I was on.
 # Comments
 ## Read Comments
-* As a registered gamer, I want to be able to read comments on gamer-logs, so I can see the opinions of other gamers.
+* As a registered user, I want to be able to read comments on posts, so I can see the opinions of other users.
 ### Acceptance Criteria
 * When I'm on a post page, I will see an icon for comments.
 * When I click on the icon, a comments sidebar will appear on the right side of the page.
 * The sidebar will contain all of the previous comments on the post.
-* The comments will be ordered from most recent to least recent.
+* The comments will be ordered.
 
 ## Create Comment
-* As a registered gamer, I want to be able to comment on gamer-logs, so I can share my opinions.
+* As a registered user, I want to be able to comment on posts, so I can share my opinions.
 ### Acceptance Criteria
-* There will be a text input box at the top of the comments sidebar.
-* I can write my own comment in the text box and hit submit to submit my comment.
-* My new comment will appear at the top of the comments sidebar.
+* There will be a text input box on the post.
+* I can write my own comment in the text box and hit submit to add my comment.
+* My new comment will be added to the list of posted comments for the post.
 
 ## Update Comment
-* As a registered gamer, I want to be able to edit my comments, so that I can fix mistakes and rephrase if necessary
+* As a registered user, I want to be able to edit my comments, so that I can fix mistakes and rephrase if necessary.
 ### Acceptance Criteria
-* When I'm logged in, I will see a button for editing on comments that I wrote.
-* When I click the edit button, a new form will appear, prepopulated with the text from my comment.
+* When I'm logged in, I will see a button for editing my own comments.
+* When I click the edit button, a new form will appear, pre-populated with the text from my original comment.
 * I can make changes, and click a submit button on the form to update my comment.
 
 ## Delete Comment
-* As a registered gamer, I want to be able to delete my comments, so that I can remove the comment from the post.
+* As a registered user, I want to be able to delete my comments, so that I can remove the comment from the post.
 ### Acceptance Criteria
-* When I'm logged in, I will see a button for editing on comments that I wrote.
+* When I'm logged in, I will see a button for editing comments that I wrote on posts.
 * When I click the delete button, my comment will be removed from the comments section.
 
 # Likes
@@ -79,19 +79,19 @@
 ## Delete Likes
 * As a registered and authorized user, I want to be able to remove my likes from any posts and comments that I've liked in the past, so I can remove the like if I realize I do not like the post.
 ### Acceptance Criteria 
-* When seeing a post or comment there will be a like button that indicates I have already liked it.
-* When I click the button, it will revert to its original color and the total number of likes will decrease by one.
+* When seeing a post or comment there will be a button that will indicate whether I have liked the post or not.
+* When I click the button, it will change the button and the total number of likes will increase or decrease by one, depending on if I liked or unliked the post.
 
 # Follows
 ## Create Follow
-* As a registered and authorized gamer, I want to be able follow other users, so I can read their posts in my feed.
+* As a registered and authorized user, I want to be able follow other users, so I can read their posts in my feed.
 ### Acceptance Criteria
-* When I'm reading a post, there will be a "follow" button next to the author's name.
+* When I'm reading a post, there will be a "follow" button next to the post author's name.
 * When I click the button, the "follow" button will change to "following".
 * The author's stories will then appear on my feed.
 
 ## Delete Follow
-* As a registered and authorized gamer, I want to be able to unfollow anyone I have followed, so I can no longer see their posts on my feed.
+* As a registered and authorized user, I want to be able to unfollow anyone I have followed, so I can no longer see their posts on my feed.
 ### Acceptance Criteria
 * When I'm reading a post, there will be a "following" button next to the author's name.
 * When I click the button, the "following" button will change to "follow".
