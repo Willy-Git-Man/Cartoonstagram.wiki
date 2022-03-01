@@ -6,7 +6,7 @@
 * Users can only access the site after logging in.
 
 Logged in users are directed to their profile page which displays their events, groups, and RSVPS.
-## 3: Users can Create/Read/Update/Delete (post) 'Images'
+## 3: Users can Create/Read/Update/Delete (post) 'Images' and their descriptions
 ## 4: Users can Create/Read/Delete/Update 'Comments'
 ## 5: Users can Create/Read/Update 'Likes'
-## 6: User can Create/Delete Follows
+## 6: Users can Create/Delete Follows
