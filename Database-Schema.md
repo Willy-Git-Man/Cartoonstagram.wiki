@@ -7,8 +7,7 @@
 | email | string | not null, unique |
 | hashPassword| string | not null|
 | profile_img_src | text | nullable |
-| createdAt | datetime | not null |
-| updatedAt | datetime | not null |
+
 
 ## Posts
 
@@ -20,7 +19,6 @@
 | location | string | nullable |
 | userId | integer | not null, foreign key references Users |
 | createdAt | datetime | not null |
-| updatedAt | datetime | not null |
 
 ## Comments
 
@@ -30,8 +28,7 @@
 | comment_content | text | not null |
 | userId | integer | not null, foreign key references Users |
 | postId | integer | not null, foreign key references Posts |
-| createdAt | datetime | not null |
-| updatedAt | datetime | not null |
+
 
 ## Likes
 
