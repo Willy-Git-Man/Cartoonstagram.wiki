@@ -102,12 +102,12 @@
 * As a registered and authorized user, I want to be able follow other users, so I can read their posts in my feed.
 ### Acceptance Criteria
 * When I'm reading a post, there will be a "follow" button next to the post author's name.
-* When I click the button, the "follow" button will change to "following".
-* The author's stories will then appear on my feed.
+* When I click the button, the "follow" button will change to "unfollow" to ease the unfollowing process.
+* The author's stories will then appear on my main feed.
 
 ## Delete Follow
 * As a registered and authorized user, I want to be able to unfollow anyone I have followed, so I can no longer see their posts on my feed.
 ### Acceptance Criteria
-* When I'm reading a post, there will be a "following" button next to the author's name.
-* When I click the button, the "following" button will change to "follow" and vice versa for unfollowing.
+* When I'm reading a post, there will be a "unfollow" button next to the author's name.
+* When I click the button, the "unfollow" button will change to "follow" and vice versa for unfollowing.
 * The author's stories will then no longer appear on my feed.
