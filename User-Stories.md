@@ -86,13 +86,13 @@
 
 # Likes
 ## Create Likes
-* As a registered and authorized user, I want to be able to like posts and comments that are on my feed, so I can show my enjoyment from reading the post.
+* As a registered and authorized user, I want to be able to like posts that are on my feed, so I can show my enjoyment from reading the post.
 ### Acceptance Criteria
 * When seeing a post or comment there will be a like button.
 * When I click the like button the color will change and the total number of likes will increase by one.
 
 ## Delete Likes
-* As a registered and authorized user, I want to be able to remove my likes from any posts and comments that I've liked in the past, so I can remove the like if I realize I do not like the post.
+* As a registered and authorized user, I want to be able to remove my likes from any posts that I've liked in the past, so I can remove the like if I realize I do not like the post.
 ### Acceptance Criteria 
 * When seeing a post or comment there will be a button that will indicate whether I have liked the post or not.
 * When I click the button, it will change the button and the total number of likes will increase or decrease by one, depending on if I liked or unliked the post.
