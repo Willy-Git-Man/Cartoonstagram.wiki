@@ -6,7 +6,7 @@
 | username | string(50)  | not null, unique |
 | email | string | not null, unique |
 | hashPassword| string | not null|
-| profile_img_src | text | nullable |
+| profile_img_src | text | not null |
 
 
 ## Posts
