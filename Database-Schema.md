@@ -15,7 +15,7 @@
 | ------------- | ------------- | --------------- |
 | id            | serial      |  primary key, not null  |
 | img_src | text | not null |
-| caption_content | text | nullable |
+| content | text | nullable |
 | location | string | nullable |
 | userId | integer | not null, foreign key references Users |
 | createdAt | datetime | not null |
